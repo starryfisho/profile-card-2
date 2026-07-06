@@ -1,0 +1,106 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+}
+
+
+.container {
+        height: 100vh;
+        width: 100%;
+        background: linear-gradient(to left, rgba(99, 252, 232, 0.52), rgba(255, 248, 110, 0.509));
+        display: flex;
+        justify-content: center;
+        align-items: center;
+}
+
+.profile-card {
+        width: 500px;
+        height: 600px;
+        background: white;
+        box-shadow: 50px 50px 100px rgba(125, 125, 125, 0.686);
+        border-radius: 10px;
+}
+
+#part1 {
+
+        display: flex;
+        flex-direction: column;
+        gap: 70px;
+}
+
+#fbtn {
+        position: absolute;
+        right: 5%;
+        top: 5%;
+        background-color: white;
+        padding: 10px 20px;
+        border: 5px solid #ffe04582;
+        border-radius: 10px;
+        color: #0000008c;
+        letter-spacing: 1.5px;
+        font-weight: 600;
+}
+
+#imagecontainer {
+        border-radius: 10px 10px 0px 0px;
+        position: relative;
+        height: 200px;
+        width: 100%;
+        background-color: rgba(255, 248, 110, 0.606);
+}
+
+#profileimage {
+        top: 50%;
+        left: 5%;
+        position: absolute;
+        height: 150px;
+        border-radius: 50%;
+        border: 5px solid white;
+}
+
+#textcontainer {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-left: 20px;
+}
+
+.text,
+.text1 {
+        color: #000000b0;
+        font-weight: 550;
+}
+
+#bio,
+.text2 {
+        font-size: 14px;
+        color: #000000b0;
+        font-weight: 400;
+        letter-spacing: 1px;
+}
+
+#part2 {
+        margin: 25px 20px 0px 20px;
+        height: 100px;
+        display: grid;
+        grid-template: 1fr 1fr 1fr/ 1fr 1fr 1fr;
+}
+
+#part3 {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        height: 50px;
+
+}
+
+#part3 button {
+        background-color: #FFFAA0;
+        border: 2px solid white;
+}
+
+#part3 i {
+        font-size: 25px;
+        color: rgb(0, 0, 0);
+}
