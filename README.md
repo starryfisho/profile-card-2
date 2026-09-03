@@ -23,7 +23,7 @@ A front-end practice project recreating a stats-driven profile card (likes, post
 ## Project Overview
 Single-page static UI focused on card composition, gradient backgrounds, and stat blocks.
 
-![Preview](images/profileimage2.jpeg)
+![Preview](images/screenshot.png)
 
 ---
 
