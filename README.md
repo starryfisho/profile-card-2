@@ -16,7 +16,7 @@ A gradient glassmorphism-style profile card UI built with pure HTML & CSS.
 ---
 
 ## About the Project
-A front-end practice project recreating a stats-driven profile card (likes, posts, followers) with a soft gradient background, custom bio, and social action buttons — styled entirely with CSS.
+A front-end practice project recreating a stats-driven profile card (likes, posts, followers) with a soft gradient background, custom bio, and social action buttons - styled entirely with CSS.
 
 ---
 
@@ -42,7 +42,7 @@ Single-page static UI focused on card composition, gradient backgrounds, and sta
 ---
 
 ## Dependencies
-No package manager used — Font Awesome loaded via CDN:
+No package manager used - Font Awesome loaded via CDN:
 ```html
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 ```
@@ -55,7 +55,7 @@ No package manager used — Font Awesome loaded via CDN:
 git clone https://github.com/rifatunnesarifa/profile-card-2.git
 cd profile-card-2
 ```
-2. Open `index.html` directly in a browser — no build step needed.
+2. Open `index.html` directly in a browser - no build step needed.
 
 ---
 
